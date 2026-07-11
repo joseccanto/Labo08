@@ -84,7 +84,7 @@ private fun MainScaffold(sessionVm: SessionViewModel) {
             startDestination = "gps",
             modifier         = Modifier.padding(padding)
         ) {
-            composable("gps")     { GpsScreen() }
+            composable("gps")   { GpsScreen(viewModel = viewModel()) }
             composable("media")   { MediaScreen() }
             composable("audio")   { AudioScreen() }
             composable("sync")    { SyncScreen() }

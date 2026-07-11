@@ -36,18 +36,18 @@
     <uses-feature android:name="android.hardware.wifi"              android:required="false" />
 
     <application
-        android:name=".DemoDataApp"
+        android:name=".DemoData"
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="@xml/backup_rules"
-        android:icon="@drawable/data_icon"
+        android:icon="@mipmap/ic_launcher"
         android:label="@string/app_name"
-        android:roundIcon="@drawable/data_icon"
+        android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:theme="@style/Theme.DemoData">
+        android:theme="@style/Theme.WebApp3">
 
         <service
-            android:name=".services.GpsCaptureService"
+            android:name=".service.GpsCaptureService"
             android:foregroundServiceType="location"
             android:exported="false" />
 
@@ -55,7 +55,7 @@
             android:name=".MainActivity"
             android:exported="true"
             android:label="@string/app_name"
-            android:theme="@style/Theme.DemoData">
+            android:theme="@style/Theme.WebApp3">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
@@ -69,7 +69,7 @@
             android:grantUriPermissions="true">
             <meta-data
                 android:name="android.support.FILE_PROVIDER_PATHS"
-                android:resource="@xml/file_paths" />
+                android:resource="@xml/file_paths"/>
         </provider>
 
     </application>
